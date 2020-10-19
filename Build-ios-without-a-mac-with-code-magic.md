@@ -23,4 +23,4 @@ In the Identity section:
 6. Update app version:
 I am also not sure but I updated the build version to 1.0.0+1
     * To update it, navigate to the pubspec.yaml file and update the following line:
-`version: 1.0.0+1`
+```version: 1.0.0+1```
