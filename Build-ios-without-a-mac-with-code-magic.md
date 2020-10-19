@@ -11,8 +11,8 @@
 In the Identity section:
     * Display Name
         The display name of your app.
-Bundle Identifier
-    The App ID you registered on App Store Connect.
+    * Bundle Identifier
+         The App ID you registered on App Store Connect.
 
 In the Signing & Capabilities section:
 
