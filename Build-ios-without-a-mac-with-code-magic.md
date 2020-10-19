@@ -19,3 +19,6 @@ In the Identity section:
 
 5. In the deployment info section: 
     * Target device: I got a warning saying that my target device was 9.0 but project said 8.0. Not sure if It is a real problem, but I got rid of those warnings.
+
+6. Update app version:
+I am also not sure but I updated the build version to 1.0.0+1
