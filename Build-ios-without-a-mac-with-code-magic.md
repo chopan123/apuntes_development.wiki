@@ -9,11 +9,13 @@
 
 2. Verify the most important settings.
 In the Identity section:
-    * Display Name
-        The display name of your app.
-    * Bundle Identifier
-         The App ID you registered on App Store Connect.
+    * Display Name: The display name of your app.
+    * Bundle Identifier: The App ID that it is going to be used by codemagic and Firebase (shit I have to change that Maybe not).
 
-In the Signing & Capabilities section:
+3. In the Signing & Capabilities section:
+    * Uncheck Automatically manage signing I think Codemagic needs to make this manual, but not sure.
 
-Uncheck Automatically manage signing I think codemagic needs to make this manual, but not sure.
+4. In Team Select you Apple ID account linked to the team that is going to upload
+
+5. In the deployment info section: 
+    * Target device: I got a warning saying that my target device was 9.0 but project said 8.0. Not sure if It is a real problem, but I got rid of those warnings.
