@@ -25,3 +25,5 @@ I am also not sure but I updated the build version to 1.0.0+1
     * To update it, navigate to the pubspec.yaml file and update the following line:
 
 ```version: 1.0.0+1```
+
+7. Run `flutter build ios` even if it fails (I think it might override the version in other files`
