@@ -34,7 +34,7 @@ In the Identity section:
     * Target device: I got a warning saying that my target device was 9.0 but project said 8.0. Not sure if It is a real problem, but I got rid of those warnings.
 
 6. Update app version:
-I am also not sure but I updated the build version to 1.0.0+1
+I am also not sure but I updated the build version to 1.0.0+1 (or whatever other version)
     * To update it, navigate to the pubspec.yaml file and update the following line:
 
 ```version: 1.0.0+1```
