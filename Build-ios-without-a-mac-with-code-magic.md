@@ -6,10 +6,11 @@
 Select your app, then go to Publish and then configure it
 
 ### Configure AppStore Connect
-[x] Check Enable App Store Connect publishing
+Check Enable App Store Connect publishing
 Fill your Apple ID
 
 go to https://appleid.apple.com/
+
 On the security section click con Generate Password, under APP-SPECIFIC PASSWORD
 
 ## Make a virtual machine with macOS for installing Xcode and change the Runner configuration
