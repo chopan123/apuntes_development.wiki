@@ -38,7 +38,8 @@ I am also not sure but I updated the build version to 1.0.0+1 (or whatever other
     * To update it, navigate to the pubspec.yaml file and update the following line:
 
 ```version: 1.0.0+1```
+    * Then run `flutter packages get`
 
-7. Run `flutter build ios` even if it fails (I think it might override the version in other files)
+    * Run `flutter build ios` even if it fails (It overrides the version in other files, even if it fails)
 
-8. Modify with Xcode Runner -> Flutter -> Appframework.plist
+8. Modify with Xcode Runner -> Flutter -> AppFrameworkInfo.plist and choose Minimun OS Version
