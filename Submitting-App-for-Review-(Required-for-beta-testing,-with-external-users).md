@@ -9,10 +9,11 @@
 
          flutter_icons: image_path_android: "images/logoapp.png" image_path_ios: "images/logoapp.png" android: true ios: true
 
-    run commands : `flutter pub get`
-    run commands : `flutter pub pub run flutter_launcher_icons:main`
-    run commands : `flutter clean`
-    run commands : `flutter run` (or `install`)
+    3. run commands : 
+        1. `flutter pub get`
+        2. `flutter pub pub run flutter_launcher_icons:main`
+        3. `flutter clean`
+        4. `flutter run` (or `install`)
 
 
 3. Write **promotional text** (Consider SEO)
