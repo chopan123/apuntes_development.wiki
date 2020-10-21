@@ -6,9 +6,12 @@
     1. Add flutter_launcher_icons: ^0.7.3 code Plugin to pubspec.yaml
 
     2. in pubspec.yaml :
-
-         flutter_icons: image_path_android: "images/logoapp.png" image_path_ios: "images/logoapp.png" android: true ios: true
-
+        ```
+        flutter_icons: 
+            image_path: "images/logoapp.png" 
+            android: true 
+            ios: true
+        ```
     3. run commands : 
         1. `flutter pub get`
         2. `flutter pub pub run flutter_launcher_icons:main`
