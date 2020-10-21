@@ -25,4 +25,5 @@
 6. Description (Consider SEO)
 7. Upload a build using Xcode or Codemagic 
 8. Set up Content Rights
-9. Upload Privacy Policy
+9. Upload Privacy Policy:
+    Useful web https://app-privacy-policy-generator.firebaseapp.com/
