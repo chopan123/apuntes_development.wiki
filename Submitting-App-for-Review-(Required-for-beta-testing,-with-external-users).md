@@ -3,16 +3,16 @@
 2. Change Flutter icon:
 
 
-    Add flutter_launcher_icons: ^0.7.3 code Plugin to pubspec.yaml
+    1. Add flutter_launcher_icons: ^0.7.3 code Plugin to pubspec.yaml
 
-    in pubspec.yaml :
+    2. in pubspec.yaml :
 
-    flutter_icons: image_path_android: "images/logoapp.png" image_path_ios: "images/logoapp.png" android: true ios: true
+         flutter_icons: image_path_android: "images/logoapp.png" image_path_ios: "images/logoapp.png" android: true ios: true
 
-    run commands : flutter pub get
-    run commands : flutter pub pub run flutter_launcher_icons:main
-    run commands : flutter clean
-    run commands : flutter run it worked for me
+    run commands : `flutter pub get`
+    run commands : `flutter pub pub run flutter_launcher_icons:main`
+    run commands : `flutter clean`
+    run commands : `flutter run` (or `install`)
 
 
 3. Write **promotional text** (Consider SEO)
