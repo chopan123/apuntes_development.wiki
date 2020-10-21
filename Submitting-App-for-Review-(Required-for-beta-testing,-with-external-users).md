@@ -2,7 +2,7 @@
 1. Screenshots for iphone and Ipad (2nd, 3rd generation)
 2. Change Flutter icon:
 
-
+    1. The Icon must not have alpha channel
     1. Add flutter_launcher_icons: ^0.7.3 code Plugin to pubspec.yaml
 
     2. in pubspec.yaml :
