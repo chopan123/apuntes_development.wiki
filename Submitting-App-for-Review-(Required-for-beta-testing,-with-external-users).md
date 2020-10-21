@@ -1,0 +1,24 @@
+# Tasks
+1. Screenshots for iphone and Ipad (2nd, 3rd generation)
+2. Change Flutter icon:
+
+
+    Add flutter_launcher_icons: ^0.7.3 code Plugin to pubspec.yaml
+
+    in pubspec.yaml :
+
+    flutter_icons: image_path_android: "images/logoapp.png" image_path_ios: "images/logoapp.png" android: true ios: true
+
+    run commands : flutter pub get
+    run commands : flutter pub pub run flutter_launcher_icons:main
+    run commands : flutter clean
+    run commands : flutter run it worked for me
+
+
+3. Write **promotional text** (Consider SEO)
+4. Select Keywords (Consider SEO)
+5. Support URL and Marketing URL
+6. Description (Consider SEO)
+7. Upload a build using Xcode or Codemagic 
+8. Set up Content Rights
+9. Upload Privacy Policy
