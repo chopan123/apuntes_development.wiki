@@ -27,3 +27,6 @@
 8. Set up Content Rights
 9. Upload Privacy Policy:
     * Useful web https://app-privacy-policy-generator.firebaseapp.com/
+
+# Other Stuff
+1. When using firebase upload the Firebase File using Xcode
