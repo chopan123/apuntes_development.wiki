@@ -1,3 +1,3 @@
 # Target Runner
 * In `Signing & Capabilities` : Check`Automatic manage signing`
-* In `build settings`: Apple Development
+* In `build settings`-> `Code Signing Identity` Choose `Apple Development`
