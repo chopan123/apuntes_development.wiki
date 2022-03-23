@@ -51,5 +51,6 @@ http://ganache:8545/
 ## Interesting links
 [Eattheblocks: It has a Fork Mainnet tutorial](https://eattheblocks.com/getting-started-with-ganache-v7/) 
 
-Ganache 
 [Ganache-cli API reference](https://github.com/trufflesuite/ganache-cli-archive/blob/master/README.md)
+
+[TofuNFT verifier](https://tofunft.com/tools/validator)
