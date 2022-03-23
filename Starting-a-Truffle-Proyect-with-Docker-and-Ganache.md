@@ -40,7 +40,8 @@ truffle unbox PureStake/moonbeam-truffle-box
 accept everything (it will overwrite some stuff, but there is no problem
 Reconfigure truffle-config: For me, I like:
 ```
-network_id: 1337,
+network_id: 1337
+```
 and the ganache RPC should be
 ```
 http://ganache:8545/
