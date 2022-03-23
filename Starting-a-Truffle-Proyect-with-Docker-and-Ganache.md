@@ -9,16 +9,26 @@ create folders:
 ## Start Ganache
 Start node project
 ```
+yarn init
 ```
+
 install ganache
 ```
 yarn add ganache
 ```
+
 setup `package.json` to expose ganache in order to connect to truffle project, add: 
 ```
+"ganache": "npx ganache-cli -v -h 0.0.0.0 -i='1337' -d -e 1000000000000 --gasLimit 0x7a1200"
 ```
+or 
+```
+"ganache": "npx ganache-cli -v --db='./build/data/save/' -h 0.0.0.0 -i='1337' -d --mnemonic=\"${GANACHE_SEED_PHRASE}\" -e 1000000000000 --gasLimit 0x7a1200",
+```
+to `scripts`
+
 ## Start truffle project
-unbox? an NFT?
+unbox? an NFT? Moonbeam
 start from 0?
 
 ## Interesting links
