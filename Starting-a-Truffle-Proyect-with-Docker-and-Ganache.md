@@ -54,3 +54,5 @@ http://ganache:8545/
 [Ganache-cli API reference](https://github.com/trufflesuite/ganache-cli-archive/blob/master/README.md)
 
 [TofuNFT verifier](https://tofunft.com/tools/validator)
+
+[MerkleTree Proof Generator](https://github.com/miguelmota/merkletreejs[merkletreejs])
